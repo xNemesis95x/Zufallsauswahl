@@ -34,6 +34,7 @@ spiele_mapping = {
     "Dragon's Dogma" : lambda fenster: Spieleauswahl (fenster, Dragons_Dogma_Auswahlliste),
     "Dragon's Dogma 2": lambda fenster: Spieleauswahl (fenster, Dragons_Dogma_2_Auswahlliste),
     "Elden Ring": lambda fenster: Spieleauswahl (fenster, Elden_Ring_Auswahlliste),
+    "Enshrouded": lambda fenster: Spieleauswahl (fenster, Enshrouded_Auswahlliste),
     "Fallout 76": lambda fenster: Spieleauswahl (fenster, Fallout_76_Auswahlliste),
     "Final Fantasy XIV (Online)": lambda fenster: Spieleauswahl (fenster, Final_Fantasy_XIV_Auswahlliste),
     "For the King": lambda fenster: Spieleauswahl (fenster, For_the_King_Auswahlliste),
