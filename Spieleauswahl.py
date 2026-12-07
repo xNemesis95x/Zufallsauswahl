@@ -112,9 +112,6 @@ Dragons_Dogma_2_Auswahlliste = ["Kämpfer", "Bogenschütze", "Magier", "Dieb", "
 
 Elden_Ring_Auswahlliste = ["Held", "Bandit", "Astrologe", "Krieger", "Gefangener", "Bekenner", "Bettler", "Vagabund", "Prophet", "Samurai"]
 
-Enshrouded_Auswahlliste = ["Assasine", "Athlet", "Barbar", "Bestienmeister", "Gauner", "Heiler", "Kampfmagier", "Krieger", "Tank", "Überlebender",
-                          "Waldläufer", "Zauberer"]
-
 Fallout_76_Auswahlliste = ["Pistolen", "nicht-automatisches Gewehr", "vollautomatisches Gewehr", "Bogen / Armbrust", "Shotguns", "schwere Waffen", "explosive Gewehre",
                            "einhand Nahkampf", "zweihand Nahkampf", "Faustwaffen"]
 
