@@ -88,7 +88,7 @@ Deep_Rock_Rogue_Core_Auswahlliste = ["Falknerin", "Wächter", "Rückspäherin", 
 
 Destiny_2_Auswahlliste = ["Warlock", "Jäger", "Titan"]
 
-Diablo_4_Auswahlliste = ["Barbar", "Druide", "Geistgeborener", "Jäger", "Totenbeschwörer", "Zauberer"]
+Diablo_4_Auswahlliste = ["Barbar", "Druide", "Geistgeborener", "Jäger", "Totenbeschwörer", "Zauberer", "Paladin", "Hexenmeister"]
 
 Divinity_Original_Sin_2_Auswahlliste = ["Hexe", "Zauberer", "Kampfmagier", "Beschwörer", "Verzauberer", "Kämpfer", "Inquisitor", "Metamorph",
                                         "Ritter", "Kleriker", "Schattenklinge", "Schurke", "Waldläufer", "Wildling"]
