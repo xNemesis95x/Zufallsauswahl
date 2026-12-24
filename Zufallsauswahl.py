@@ -47,6 +47,7 @@ spiele_mapping = {
     "Monster Hunter Stories 2": lambda fenster: Spieleauswahl (fenster, Monster_Hunter_Stories_2_Auswahlliste),
     "Oblivion": lambda fenster: Spieleauswahl (fenster, Oblivion_Auswahlliste),
     "Pathfinder: Wrath of the Righteous": lambda fenster: Spieleauswahl (fenster, Pathfinder_Wrath_of_the_Righteous_Auswahlliste),
+    "Path of Exile 2": lambda fenster: Spieleauswahl (fenster, Path_of_Exile_2_Auswahlliste),
     "Remnant 2": lambda fenster: Spieleauswahl (fenster, Remnant_2_Auswahlliste),
     "Shakes and Fidget": lambda fenster: Spieleauswahl (fenster, Shakes_and_Fidget_Auswahlliste),
     "SWTOR": lambda fenster: Spieleauswahl (fenster, SWTOR_Auswahlliste),

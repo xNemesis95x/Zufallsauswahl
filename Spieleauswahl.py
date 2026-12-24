@@ -153,6 +153,8 @@ Pathfinder_Wrath_of_the_Righteous_Auswahlliste = ["Alchemist", "Arcanist", "Barb
                                                   "Inquisitor", "Kineticist", "Magus", "Monk", "Oracle", "Paladin", "Ranger", "Rogue", "Shaman", "Shifter", "Skald",
                                                   "Slayer", "Sorcerer", "Warpriest", "Witch", "Wizard"]
 
+Path_of_Exile_2_Auswahlliste = ["Krieger", "Söldner", "Waldläuferin", "Jägerin", "Mönch", "Zauberin", "Hexe", "Druide", "Shadow", "Duellant"]
+
 Remnant_2_Auswahlliste = ["Alchemist", "Archon", "Challenger", "Engineer", "Explorer", "Gunslinger", "Handler", "Hunter", "Invader",
                           "Invoker", "Medic", "Summoner", "Ritualist", "Warden"]
 
